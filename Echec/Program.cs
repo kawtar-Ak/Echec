@@ -3,9 +3,7 @@ using System.Collections.Generic;
 
 namespace JeuEchecs
 {
-    // ============================
-    // Classe Case
-    // ============================
+   
     public class Case
     {
         public char Couleur { get; set; } // B = blanc, N = noir
